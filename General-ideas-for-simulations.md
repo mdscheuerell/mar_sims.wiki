@@ -26,11 +26,14 @@ What to compare? We need to think about what we want to use as a metric of compa
 - MS: I think we could use some realistic values for our "species", but not worry about varying them within a particular trophic level or spp
 
 ## Missing covariates
-- I don’t think this is high priority, and maybe just left for the discussion. It would be a good lead into the time varying paper, because one way to deal with unknown / time-varying covariates would be to treat some of these parameters as time-varying
+- EW: I don’t think this is high priority, and maybe just left for the discussion. It would be a good lead into the time varying paper, because one way to deal with unknown / time-varying covariates would be to treat some of these parameters as time-varying  
+MS: I agree. Let's leave this for another project
 
 ## Priors
-- Again, might be low priority. Some sensitivity to choice of priors – especially on the B matrix / interactions would be great though, because we’ve found with TVVARSS that B elements can be sensitive
+- EW: Again, might be low priority. Some sensitivity to choice of priors – especially on the B matrix / interactions would be great though, because we’ve found with TVVARSS that B elements can be sensitive  
+- MS: I think it's worth spending some time on this because the focus here is on the Bayesian aspect
 
 ## Model Mis-specification
-- I think we have this kind of built into the models. It could be as simple as adding/ removing a single off diagonal element, and fitting a couple alternative models (including an unconstrained B matrix) 
+- EW: I think we have this kind of built into the models. It could be as simple as adding/ removing a single off diagonal element, and fitting a couple alternative models (including an unconstrained B matrix)  
+- MS: I agree that this is important. I don't think we need to do a comprehensive treatment as with the above topics, but it would be nice to show some examples of how/when things can go sideways.
 
