@@ -14,4 +14,7 @@ We discussed focusing on only one food web configuration with a fixed length of 
 
 We discussed analyzing the L WA plankton community sensu Hampton et al. (2006), but with the inclusion of more informative priors from a paper like Ives et al. (2003).
 
+# References
+
+Auger-Méthé et al. (2016) [State-space models’ dirty little secrets: even simple linear Gaussian models can have estimation problems](https://doi.org/10.1038/srep26677)
 
