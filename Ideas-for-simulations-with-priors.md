@@ -20,6 +20,8 @@ We discussed analyzing the L WA plankton community sensu Hampton et al. (2006), 
 
 Auger-Méthé et al. (2016) [State-space models’ dirty little secrets: even simple linear Gaussian models can have estimation problems](https://doi.org/10.1038/srep26677)
 
+See & Holmes (2013) [Reducing bias and improving precision in species extinction forecasts](https://doi.org/10.1890/14-2003.1)
+
 ***
 
 # Ideas from 22 Aug 2019
